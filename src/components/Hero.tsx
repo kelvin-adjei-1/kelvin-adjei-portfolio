@@ -12,6 +12,7 @@ const Hero = () => (
         <p className="mt-5 max-w-xl text-lg leading-relaxed text-secondary-600 dark:text-secondary-400">From AI-assisted workflows to production applications, I bring together engineering, cloud, and data to build for the real world.</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="#projects" className="btn-primary">Explore my projects <span className="ml-2" aria-hidden="true">→</span></a>
+          <a href="#/blog" className="btn-secondary">Read the blog</a>
           <a href="#contact" className="btn-secondary">Get in touch</a>
         </div>
         <div className="mt-8 flex flex-wrap items-center gap-5 text-sm">

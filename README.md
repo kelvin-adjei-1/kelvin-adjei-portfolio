@@ -23,6 +23,6 @@ The production files are generated in `dist`.
 
 ## Updating the portfolio
 
-Project descriptions, skills, experience, and contact links are maintained in `src/data/portfolio.ts`. The page sections live in `src/components`; global styles are in `src/index.css`.
+Project descriptions, skills, experience, and contact links are maintained in `src/data/portfolio.ts`. The page sections live in `src/components`; global styles are in `src/index.css`. The blog, including article byline and date, is in `src/components/Blog.tsx`. Blog links use hash routes so they work on the GitHub Pages deployment and can be shared or refreshed directly.
 
 The contact link opens the visitor's email application; the site does not submit or store messages. The site uses a teal-accented light theme and a violet-accented dark theme; the visitor's preference is saved in the browser. Project links are shown only when a destination is available.

@@ -23,11 +23,15 @@ const Projects = () => (
                 {project.technologies.map((technology) => <li key={technology} className="skill-tag">{technology}</li>)}
               </ul>
             )}
-            {project.status && <p className="mt-auto pt-6 font-mono text-xs text-secondary-600 dark:text-secondary-400">{project.status}</p>}
-            {project.link && (
-              <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3 pt-6">
-                <a className="text-link" href={project.link} target="_blank" rel="noopener noreferrer">{project.linkLabel} <span aria-hidden="true">↗</span></a>
-                {project.secondaryLink && <a className="text-link" href={project.secondaryLink} target="_blank" rel="noopener noreferrer">{project.secondaryLabel} <span aria-hidden="true">↗</span></a>}
+            {(project.status || project.link) && (
+              <div className="mt-auto pt-6">
+                {project.status && <p className="font-mono text-xs text-secondary-600 dark:text-secondary-400">{project.status}</p>}
+                {project.link && (
+                  <div className={`flex flex-wrap gap-x-6 gap-y-3 ${project.status ? 'mt-4' : ''}`}>
+                    <a className="text-link" href={project.link} target="_blank" rel="noopener noreferrer">{project.linkLabel} <span aria-hidden="true">↗</span></a>
+                    {project.secondaryLink && <a className="text-link" href={project.secondaryLink} target="_blank" rel="noopener noreferrer">{project.secondaryLabel} <span aria-hidden="true">↗</span></a>}
+                  </div>
+                )}
               </div>
             )}
           </article>
