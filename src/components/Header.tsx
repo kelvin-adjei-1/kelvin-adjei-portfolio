@@ -4,17 +4,19 @@ import emblem from '../assets/images/geometric-emblem.png';
 interface HeaderProps {
   darkMode: boolean;
   toggleDarkMode: () => void;
+  isBlog: boolean;
 }
 
 const navItems = [
   { id: 'about', label: 'About' },
   { id: 'projects', label: 'Projects' },
+  { id: '/blog', label: 'Blog' },
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
 ];
 
-const Header = ({ darkMode, toggleDarkMode }: HeaderProps) => {
+const Header = ({ darkMode, toggleDarkMode, isBlog }: HeaderProps) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
@@ -26,7 +28,7 @@ const Header = ({ darkMode, toggleDarkMode }: HeaderProps) => {
             <span>Kelvin Adjei<span className="text-primary-600 dark:text-primary-300">.</span></span>
           </a>
           <div className="hidden items-center gap-1 lg:flex">
-            {navItems.map((item) => <a key={item.id} href={`#${item.id}`} className="nav-link">{item.label}</a>)}
+            {navItems.map((item) => <a key={item.id} href={`#${item.id}`} aria-current={isBlog && item.id === '/blog' ? 'page' : undefined} className="nav-link">{item.label}</a>)}
           </div>
           <div className="flex items-center gap-2">
             <button type="button" onClick={toggleDarkMode} className="focus-ring rounded-lg border border-secondary-200 px-3 py-2 text-sm font-medium hover:bg-secondary-100 dark:border-secondary-700 dark:hover:bg-secondary-800" aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}>
@@ -38,8 +40,8 @@ const Header = ({ darkMode, toggleDarkMode }: HeaderProps) => {
           </div>
         </div>
         {isMenuOpen && (
-          <div id="mobile-navigation" className="grid gap-1 border-t border-secondary-200 py-3 dark:border-secondary-800 lg:hidden">
-            {navItems.map((item) => <a key={item.id} href={`#${item.id}`} onClick={() => setIsMenuOpen(false)} className="nav-link">{item.label}</a>)}
+          <div id="mobile-navigation" className="grid max-h-[calc(100dvh-5rem)] gap-1 overflow-y-auto border-t border-secondary-200 py-3 dark:border-secondary-800 lg:hidden">
+            {navItems.map((item) => <a key={item.id} href={`#${item.id}`} onClick={() => setIsMenuOpen(false)} aria-current={isBlog && item.id === '/blog' ? 'page' : undefined} className="nav-link">{item.label}</a>)}
           </div>
         )}
       </nav>
