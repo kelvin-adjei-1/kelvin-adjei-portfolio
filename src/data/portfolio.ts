@@ -7,6 +7,15 @@ export const contact = {
 
 export const projects = [
   {
+    title: 'FormationFootballPlatform',
+    category: 'Football data & analytics',
+    description: 'A local-first football data platform for exploring competitions, teams, players, and matches.',
+    details: 'The current vertical slice includes a resumable importer, read-only API, competition and profile pages, and match timelines. Historical data coverage varies; source rights are under review before any public release.',
+    technologies: ['Angular', 'ASP.NET Core', 'PostgreSQL'],
+    status: 'Work in progress · Local prototype',
+    featured: true,
+  },
+  {
     title: 'FormationAI',
     category: 'AI engineering workspace',
     description: 'A local engineering workspace prototype for turning a task into a structured, reviewable plan.',
@@ -19,7 +28,7 @@ export const projects = [
     title: 'MyHealthJourney',
     category: 'Health & wellness',
     description: 'A mobile-first health journey tracker bringing nutrition, training, recovery, and progress into one place.',
-    details: 'Includes private accounts, daily tracking, and evidence-based weekly reviews with explicit user decisions and plan history.',
+    details: 'Includes private accounts, nutrition and training logs, recovery check-ins, and evidence-based weekly reviews with explicit user decisions and plan history.',
     technologies: ['Angular', 'ASP.NET Core', 'PostgreSQL'],
     status: 'Private repository',
     featured: true,

@@ -39,6 +39,10 @@
     @apply rounded-lg px-4 py-3 text-sm font-semibold text-secondary-700 hover:bg-primary-50 hover:text-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 dark:text-secondary-200 dark:hover:bg-primary-500/20 dark:hover:text-primary-200;
   }
 
+  .nav-link[aria-current="page"] {
+    @apply bg-primary-50 text-primary-800 dark:bg-primary-500/20 dark:text-primary-200;
+  }
+
   .section-heading {
     @apply mb-10 max-w-2xl;
   }
