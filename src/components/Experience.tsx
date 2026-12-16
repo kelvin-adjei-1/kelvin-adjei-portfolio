@@ -8,9 +8,9 @@ const Experience = () => (
         <h2 id="experience-heading">Experience & education.</h2>
         <p>Building enterprise applications and solving problems across healthcare, customer service, and banking.</p>
       </div>
-      <div className="space-y-5">
+      <div className="space-y-5 border-l-2 border-primary-200 pl-5 dark:border-primary-400/20 sm:ml-3 sm:pl-8">
         {experiences.map((experience) => (
-          <article key={experience.title} className="portfolio-card grid gap-5 md:grid-cols-[220px_1fr] md:gap-10">
+          <article key={experience.title} className="portfolio-card timeline-card grid gap-5 md:grid-cols-[220px_1fr] md:gap-10">
             <div>
               <p className="font-semibold text-primary-700 dark:text-primary-300">{experience.period}</p>
               <p className="mt-1 text-sm text-secondary-600 dark:text-secondary-400">{experience.location}</p>
@@ -24,7 +24,7 @@ const Experience = () => (
             </div>
           </article>
         ))}
-        <article className="portfolio-card grid gap-5 md:grid-cols-[220px_1fr] md:gap-10">
+        <article className="portfolio-card timeline-card grid gap-5 md:grid-cols-[220px_1fr] md:gap-10">
           <div>
             <p className="font-semibold text-primary-700 dark:text-primary-300">Sep 2017 – May 2021</p>
             <p className="mt-1 text-sm text-secondary-600 dark:text-secondary-400">Swarthmore, PA</p>

@@ -11,9 +11,11 @@ export const projects = [
     category: 'Football data & analytics',
     description: 'A local-first football data platform for exploring competitions, teams, players, and matches.',
     details: 'The current vertical slice includes a resumable importer, read-only API, competition and profile pages, and match timelines. Historical data coverage varies; source rights are under review before any public release.',
-    technologies: ['Angular', 'ASP.NET Core', 'PostgreSQL'],
+    technologies: ['C#', 'ASP.NET Core', 'Entity Framework Core', 'PostgreSQL', 'Angular'],
     status: 'Work in progress · Local prototype',
     featured: true,
+    link: 'https://github.com/kelvin-adjei-1/formation-football-platform',
+    linkLabel: 'View on GitHub',
   },
   {
     title: 'FormationAI',
