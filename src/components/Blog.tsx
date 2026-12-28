@@ -10,6 +10,15 @@ type Article = {
 
 const articles: Article[] = [
   {
+    path: '#/blog/building-a-22-man-football-squad',
+    title: 'Building a 22-Man Football Squad: My 2–8–4–8 Philosophy',
+    author: 'Kelvin Adjei',
+    date: '2026-12-28',
+    dateLabel: 'December 28, 2026',
+    category: 'Football & recruitment',
+    description: 'My proposed 2–8–4–8 squad-building model for Manchester United, covering recruitment priorities, player profiles, and January and summer transfer strategy.',
+  },
+  {
     path: '#/blog/designing-a-football-database-with-entity-framework-core',
     title: 'Designing a Football Database with Entity Framework Core',
     author: 'Kelvin Adjei',
@@ -185,6 +194,272 @@ model.Entity<Team>()
   </article>
 );
 
+const SquadBuildingArticle = ({ article }: { article: Article }) => (
+  <article className="mx-auto max-w-3xl">
+    <a href="#/blog" className="text-link">← All articles</a>
+    <p className="section-kicker mt-12">Football recruitment · Squad building · Manchester United</p>
+    <h1 className="text-balance text-4xl font-bold tracking-tight text-secondary-950 dark:text-white sm:text-5xl">{article.title}</h1>
+    <div className="mt-6 border-b border-primary-200 pb-6 dark:border-primary-400/20"><ArticleByline article={article} /></div>
+
+    <figure className="mt-8 overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
+      <img src={`${import.meta.env.BASE_URL}images/man-utd-tielemans-forest-2026.webp`} alt="Youri Tielemans celebrates a Manchester United goal against Nottingham Forest" className="h-72 w-full object-cover sm:h-96" />
+      <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">
+        Youri Tielemans celebrates against Nottingham Forest in the 2026/27 Premier League season. Official Manchester United match image.
+      </figcaption>
+    </figure>
+
+    <div className="mt-8 space-y-6 text-lg leading-relaxed text-secondary-700 dark:text-secondary-300">
+      <h2 className="pt-2 text-2xl font-bold text-secondary-950 dark:text-white">Introduction</h2>
+      <p>Building a successful football team takes more than signing talented players. It requires a clear recruitment philosophy, a balanced squad and an understanding of how different player profiles complement one another.</p>
+      <p>My preferred approach is what I call the <strong>2–8–4–8 philosophy</strong>: a 22-player core with two goalkeepers, eight defenders, four central midfielders and eight attackers.</p>
+      <p>The structure allows a team to compete across multiple competitions, adapt to different opponents and manage injuries without losing its identity. Using Manchester United as an example, I want to explain how I would apply this philosophy, which players I would build around, who I would move on and how I would approach the January and summer transfer windows.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">1. The 2–8–4–8 squad-building philosophy</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Position group</th><th className="py-3 pr-4">Players</th><th className="py-3">Main responsibility</th></tr></thead>
+          <tbody>
+            {[
+              ['Goalkeepers', '2', 'Reliable goalkeeping and distribution'],
+              ['Defenders', '8', 'Defensive stability, width and progression'],
+              ['Central midfielders', '4', 'Possession, defensive protection and ball progression'],
+              ['Attackers', '8', 'Goals, creativity, width and pressing'],
+              ['Total', '22', 'Balanced first-team core'],
+            ].map(([position, count, responsibility]) => (
+              <tr key={position} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{position}</td><td className="py-3 pr-4">{count}</td><td className="py-3">{responsibility}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>This structure would be supported by academy players and additional goalkeeper cover where competition regulations require it. My preferred starting point is a <strong>4–2–3–1</strong>, with the flexibility to switch to a 4–3–3.</p>
+      <p>With four central midfielders, versatility is important. At least one attacking midfielder should be capable of dropping into central midfield when needed.</p>
+      <ul className="list-disc space-y-2 pl-6">
+        <li><strong>Two goalkeepers</strong> provide a clear first and second choice.</li>
+        <li><strong>Eight defenders</strong> allow two options across the defensive line.</li>
+        <li><strong>Four central midfielders</strong> provide combinations for a double pivot.</li>
+        <li><strong>Eight attackers</strong> add depth across the wings, attacking midfield and striker.</li>
+      </ul>
+      <p>The numbers alone will not make the squad successful. Recruitment decisions must still account for fitness, quality and tactical fit.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">2. Build around a reliable core</h2>
+      <p>Every successful team needs players who establish its identity. I would recruit around six clear roles:</p>
+      <ul className="list-disc space-y-2 pl-6">
+        <li>A dependable first-choice goalkeeper.</li>
+        <li>A centre-back who can organize the defence.</li>
+        <li>A midfielder who protects the defence.</li>
+        <li>A midfielder who controls the tempo.</li>
+        <li>An attacking player who creates chances.</li>
+        <li>A striker who consistently gets into goalscoring positions.</li>
+      </ul>
+      <p>For Manchester United, I would consider Senne Lammens, Matthijs de Ligt, Kobbie Mainoo, Bruno Fernandes and Benjamin Šeško as potential members of that core. Their roles would depend on performance, availability and the system the manager wants to play.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">3. Recruit complementary player profiles</h2>
+      <p>Accumulating players with similar strengths can leave important weaknesses unresolved. A team can have several creative midfielders and still struggle to control transitions if none of them protects the defence. An attack can have gifted players and still lack someone who consistently makes runs behind the opposition.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Position</th><th className="py-3">Desired profile</th></tr></thead>
+          <tbody>
+            {[
+              ['Goalkeeper', 'Strong shot-stopping and reliable distribution'],
+              ['Centre-back', 'Leader with strong positioning'],
+              ['Centre-back', 'Mobile defender comfortable defending space'],
+              ['Full-back', 'Width and overlapping runs'],
+              ['Full-back', 'Strong one-on-one defending'],
+              ['Central midfield', 'Defensive protection, ball progression, tempo control and energy'],
+              ['Winger', 'Direct running, width and chance creation'],
+              ['Striker', 'Penalty-box movement and finishing'],
+              ['Attacking midfielder', 'Creativity between the lines'],
+            ].map(([position, profile]) => (
+              <tr key={position + profile} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{position}</td><td className="py-3">{profile}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <figure className="overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
+        <img src={`${import.meta.env.BASE_URL}images/man-utd-bruno-arsenal-2026.webp`} alt="Bruno Fernandes scores a penalty for Manchester United at Arsenal" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
+        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">Bruno Fernandes from the penalty spot at Arsenal in the 2026/27 Premier League season. Official Manchester United match image.</figcaption>
+      </figure>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">4. Make versatility part of recruitment</h2>
+      <p>I would aim to have three or four players who can perform effectively in multiple positions. A versatile player can help the team manage injuries, change formation or adjust to an opponent without making several substitutions.</p>
+      <ul className="list-disc space-y-2 pl-6">
+        <li>A full-back who can move into midfield.</li>
+        <li>A centre-back who can cover at full-back.</li>
+        <li>A winger who can play on either side.</li>
+        <li>An attacking midfielder who can operate as a second striker.</li>
+      </ul>
+      <p>Diogo Dalot and Noussair Mazraoui offer useful defensive flexibility. Matheus Cunha and Bryan Mbeumo can operate in different attacking positions. I would also give academy prospect Shea Lacey opportunities to develop across the right wing and central attacking areas.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">Manchester United — Building my preferred squad</h2>
+      <p>Manchester United provide an interesting case study because the club must balance immediate performance expectations with longer-term squad development. Using the published 2026/27 squad as a starting point, I would make several changes to create a more balanced group.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">5. Players I would move on</h2>
+      <p>The five players I would consider selling are Lisandro Martínez, Manuel Ugarte, Joshua Zirkzee, Amad and Mason Mount. These decisions reflect my preferred squad structure and tactical priorities.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Departure</th><th className="py-3 pr-4">My rationale</th><th className="py-3">Replacement profile</th></tr></thead>
+          <tbody>
+            {[
+              ['Lisandro Martínez', 'Prioritize availability and a defender comfortable covering larger spaces.', 'Mobile left-sided centre-back'],
+              ['Manuel Ugarte', 'Need more progression and composure in defensive midfield.', 'Press-resistant holding midfielder'],
+              ['Joshua Zirkzee', 'Creative forward role overlaps with other attackers.', 'Clinical penalty-box striker'],
+              ['Amad', 'Reconsider the balance of right-sided attacking options.', 'Direct winger with pace'],
+              ['Mason Mount', 'Prioritize a wider range of profiles around Bruno and Cunha.', 'Versatile attacker who offers width and goals'],
+            ].map(([player, rationale, replacement]) => (
+              <tr key={player} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{player}</td><td className="py-3 pr-4">{rationale}</td><td className="py-3">{replacement}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>I would assess these decisions carefully. Amad’s creativity would make a sale significant. Martínez’s passing ability would need to be replaced as part of the defensive plan. Neither departure should happen without a clear replacement or development plan.</p>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Performance evidence for the calls to move on</h3>
+      <p>These figures are a historical evidence snapshot, not a claim about current 2026/27 form. They help explain where profile or availability questions arise.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Player</th><th className="py-3 pr-4">Published record</th><th className="py-3">Recruitment interpretation</th></tr></thead>
+          <tbody>
+            {[
+              ['Lisandro Martínez', 'Just 14 appearances in 2023/24; another long-term injury in February 2025.', 'His passing is valuable, but recurring availability limits reliable left-sided cover.'],
+              ['Manuel Ugarte', '45 appearances in his debut season, plus 2 goals across that campaign.', 'Strong availability and defensive work, but not enough evidence of the progressive passing profile I prefer.'],
+              ['Joshua Zirkzee', 'Seven United goals in 2024/25: his debut goal and six further goals.', 'He can contribute creatively, yet the club needs a more direct penalty-box goalscoring profile.'],
+              ['Amad', '11 goals across 2024/25; a more reserved 2025/26 followed due to African Cup of Nations scheduling.', 'He has proved he can create and finish, so his sale should depend on Lacey and a direct winger being ready.'],
+              ['Mason Mount', '27 appearances in 2024/25, including 3 goals across United matches.', 'His ability remains valuable, but his role overlaps with multiple attacking profiles.'],
+            ].map(([player, record, interpretation]) => (
+              <tr key={player} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{player}</td><td className="py-3 pr-4">{record}</td><td className="py-3">{interpretation}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-base">The strongest evidence-led use of these numbers is to define recruitment requirements, not to judge a player solely from a season total. Availability, minutes, age, tactical role, chance quality and injury history should be compared before a decision.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">6. My proposed 22-man Manchester United squad</h2>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Goalkeepers — 2</h3>
+      <p>Senne Lammens as first-choice goalkeeper and Karl Darlow as experienced backup. This maintains a clear hierarchy while ensuring the backup can perform when called upon.</p>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Defenders — 8</h3>
+      <p>Diogo Dalot, Noussair Mazraoui, Patrick Dorgu, Luke Shaw, Matthijs de Ligt, Leny Yoro, Ayden Heaven and one new mobile left-sided centre-back.</p>
+      <p>The new defender must defend space, receive under pressure, progress the ball and maintain availability. Left-back cover should be reviewed carefully before committing to another signing.</p>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Central midfielders — 4</h3>
+      <p>Kobbie Mainoo, Carlos Baleba, Andrey Santos and Youri Tielemans.</p>
+      <ul className="list-disc space-y-2 pl-6">
+        <li><strong>Mainoo and Baleba:</strong> defensive protection with midfield progression.</li>
+        <li><strong>Tielemans and Baleba:</strong> a passing controller alongside defensive transition cover.</li>
+        <li><strong>Mainoo and Santos:</strong> movement and energy through midfield.</li>
+      </ul>
+      <p>Bruno Fernandes could also operate in a deeper role when the tactical situation allows it.</p>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Attackers — 8</h3>
+      <p>Bruno Fernandes, Matheus Cunha, Bryan Mbeumo, Benjamin Šeško, Marcus Rashford, Shea Lacey and two new signings: a clinical striker and a direct winger.</p>
+      <p>The new striker should offer a different penalty-box threat from Šeško. The new winger should stretch opposition defences, attack space and provide width when central forwards move inward.</p>
+
+      <figure className="overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
+        <img src={`${import.meta.env.BASE_URL}images/man-utd-leipzig-action-2026.webp`} alt="Luke Shaw makes a defensive challenge in a Manchester United match" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
+        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">Luke Shaw challenges for the ball in Manchester United's 2026/27 match against RB Leipzig. Official Manchester United match image.</figcaption>
+      </figure>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">7. Why I would promote Shea Lacey</h2>
+      <p>Academy development should be part of the squad-building strategy. I would bring Lacey into the first-team group and give him a clear pathway through first-team training, domestic cup appearances, selected substitutions and measured starts.</p>
+      <p>His development would need to be supported by experienced players and a realistic playing schedule. Promoting Lacey would influence the Amad decision by giving the club more flexibility among right-sided attacking options.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">8. My January transfer strategy</h2>
+      <p>January recruitment should focus on problems affecting the team immediately. I would avoid attempting to complete the rebuild in one window.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Priority</th><th className="py-3 pr-4">Position</th><th className="py-3">Action</th></tr></thead>
+          <tbody>
+            {[
+              ['1', 'Centre-back', 'Recruit a mobile defender with strong availability'],
+              ['2', 'Striker', 'Assess a clinical forward if goalscoring remains a concern'],
+              ['3', 'Central midfield', 'Evaluate existing combinations before signing'],
+              ['4', 'Winger', 'Identify targets and prepare for a summer move'],
+            ].map(([priority, position, action]) => (
+              <tr key={priority} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4">{priority}</td><td className="py-3 pr-4 font-semibold">{position}</td><td className="py-3">{action}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>The first priority would be a defender who can recover space, progress the ball, compete aerially and remain available. Recruitment should combine match footage, injury history and performance data.</p>
+      <p>For a striker, I would examine expected goals per 90, non-penalty expected goals, shots inside the penalty area, movement, pressing contribution and availability. A goalscoring problem may be caused by finishing, service or tactical structure rather than player quality alone.</p>
+      <p>In midfield, I would give Mainoo, Baleba, Santos and Tielemans time to establish effective partnerships. If they repeatedly fail to protect the defence while controlling possession under pressure, I would revisit the need for a specialist defensive midfielder.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">9. My summer transfer strategy</h2>
+      <p>The summer window would allow more structural change. I would focus on four areas:</p>
+      <ol className="list-decimal space-y-2 pl-6">
+        <li>Complete the attacking rebuild with a direct winger if Amad leaves.</li>
+        <li>Review Shaw, Dorgu, Dalot and Mazraoui across a full season.</li>
+        <li>Establish a clear midfield hierarchy and define the remaining roles.</li>
+        <li>Give academy players meaningful opportunities when they demonstrate readiness.</li>
+      </ol>
+      <p>The squad review would use playing time, availability, tactical contribution and development potential. It would also determine whether players outside the proposed 22, including Harry Maguire, should remain as additional cover.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">10. How I would replace the departing players</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Departure</th><th className="py-3">Replacement plan</th></tr></thead>
+          <tbody>
+            {[
+              ['Martínez', 'Sign a mobile left-sided centre-back'],
+              ['Ugarte', 'Rebalance midfield around Baleba, Mainoo, Santos and Tielemans'],
+              ['Zirkzee', 'Sign a clinical striker'],
+              ['Amad', 'Promote Lacey and recruit a direct winger'],
+              ['Mount', 'Redistribute attacking midfield duties among Bruno, Cunha and Lacey'],
+            ].map(([departure, plan]) => (
+              <tr key={departure} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{departure}</td><td className="py-3">{plan}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>The proposed plan would involve three incoming players and one academy promotion. The midfield and attacking midfield groups would absorb some responsibilities through tactical adjustments. The financial side also matters: selling players at a loss or losing too many experienced squad members at once could make the rebuild more difficult.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">11. How I would measure whether the philosophy is working</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Area</th><th className="py-3">What I would monitor</th></tr></thead>
+          <tbody>
+            {[
+              ['Defensive stability', 'Goals conceded, expected goals against and chances allowed'],
+              ['Midfield control', 'Progressive passes, turnovers and possession under pressure'],
+              ['Attacking output', 'Expected goals, shots and chances created'],
+              ['Player availability', 'Matches and minutes available'],
+              ['Squad depth', 'Performance when first-choice players are absent'],
+              ['Tactical flexibility', 'Ability to change formation without losing balance'],
+              ['Academy development', 'Meaningful minutes and improvement over time'],
+            ].map(([area, measure]) => (
+              <tr key={area} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{area}</td><td className="py-3">{measure}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>I would consider the strength of opposition when evaluating these numbers. A team can win several matches while showing underlying weaknesses, and a difficult run can hide improvements in chance creation or defensive organization.</p>
+
+      <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">Conclusion — Balance before recruitment</h2>
+      <p>My 2–8–4–8 philosophy is built around a simple idea: <strong>every player should have a purpose within the squad.</strong></p>
+      <p>I want eight defenders who provide reliable coverage, four central midfielders with complementary abilities and eight attackers who offer different ways to threaten the opposition. For Manchester United, I would build around a core that includes Lammens, De Ligt, Mainoo, Baleba, Tielemans, Bruno Fernandes and Šeško.</p>
+      <p>I would consider moving on from Martínez, Ugarte, Zirkzee, Amad and Mount, while giving Shea Lacey a first-team opportunity. My immediate recruitment priorities would be a mobile centre-back, a clinical striker and a direct winger.</p>
+      <p>The most important part would be making sure each signing solves a specific problem. A well-built squad should remain competitive when injuries happen, fixtures become congested and the manager needs to change approach.</p>
+
+      <hr className="border-primary-200 dark:border-primary-400/20" />
+      <h2 className="pt-2 text-2xl font-bold text-secondary-950 dark:text-white">About the author</h2>
+      <p><strong>Kelvin Adjei</strong> is a software developer and football enthusiast building FormationFootballPlatform, a football data and analytics application. His interests include squad building, football analytics, player recruitment and using data to understand tactical decisions.</p>
+
+      <h2 className="pt-2 text-2xl font-bold text-secondary-950 dark:text-white">Sources</h2>
+      <ul className="list-disc space-y-2 pl-6">
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team" target="_blank" rel="noreferrer">Manchester United Men’s First Team</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/news/premier-league-squad-confirmed-for-2026-27" target="_blank" rel="noreferrer">Manchester United 2026/27 Squad List</a></li>
+        <li><a className="text-link" href="https://www.premierleague.com/en/clubs/1/manchester-united/squad" target="_blank" rel="noreferrer">Premier League Manchester United Squad</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/lisandro-martinez" target="_blank" rel="noreferrer">Lisandro Martínez — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/manuel-ugarte" target="_blank" rel="noreferrer">Manuel Ugarte — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/joshua-zirkzee" target="_blank" rel="noreferrer">Joshua Zirkzee — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/amad-diallo" target="_blank" rel="noreferrer">Amad — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/mason-mount" target="_blank" rel="noreferrer">Mason Mount — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://theanalyst.com/articles/man-utd-january-transfer-priorities-stats" target="_blank" rel="noreferrer">Opta Analyst — Manchester United Transfer Priorities</a></li>
+        <li><a className="text-link" href="https://www.skysports.com/football/news/13626605/premier-league-transfers-what-your-club-plans-to-do-in-january-window-2027" target="_blank" rel="noreferrer">Sky Sports — January 2027 Transfer Plans</a></li>
+      </ul>
+      <p className="rounded-xl border border-primary-100 bg-primary-50/70 p-5 text-base dark:border-primary-400/20 dark:bg-primary-400/10"><strong>Editorial note:</strong> This article presents a personal recruitment philosophy. Proposed departures and incoming players are hypothetical.</p>
+    </div>
+    <a href="#/blog" className="text-link mt-10 inline-block">← Back to the blog</a>
+  </article>
+);
+
 export const BlogPreview = () => (
   <section className="section-padding bg-primary-50/50 dark:bg-dark-950" aria-labelledby="writing-heading">
     <div className="container-custom max-w-6xl">
@@ -203,8 +478,9 @@ export const BlogPreview = () => (
 
 const Blog = ({ hash }: { hash: string }) => {
   const article = articles.find((item) => item.path === hash);
-  const footballDatabaseArticle = articles[0];
-  const enterpriseArticle = articles[1];
+  const squadBuildingArticle = articles[0];
+  const footballDatabaseArticle = articles[1];
+  const enterpriseArticle = articles[2];
 
   return (
     <section className="hero-surface min-h-screen pb-20 pt-32 lg:pb-32 lg:pt-40">
@@ -220,6 +496,8 @@ const Blog = ({ hash }: { hash: string }) => {
               {articles.map((item) => <ArticleCard key={item.path} article={item} />)}
             </div>
           </>
+        ) : article?.path === squadBuildingArticle.path ? (
+          <SquadBuildingArticle article={squadBuildingArticle} />
         ) : article?.path === footballDatabaseArticle.path ? (
           <FootballDatabaseArticle article={footballDatabaseArticle} />
         ) : article?.path === enterpriseArticle.path ? (
