@@ -202,10 +202,9 @@ const SquadBuildingArticle = ({ article }: { article: Article }) => (
     <div className="mt-6 border-b border-primary-200 pb-6 dark:border-primary-400/20"><ArticleByline article={article} /></div>
 
     <figure className="mt-8 overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
-      <img src={`${import.meta.env.BASE_URL}images/manchester-football-stadium.jpg`} alt="A football stadium prepared for a match" className="h-72 w-full object-cover sm:h-96" />
+      <img src={`${import.meta.env.BASE_URL}images/man-utd-tielemans-forest-2026.webp`} alt="Youri Tielemans celebrates a Manchester United goal against Nottingham Forest" className="h-72 w-full object-cover sm:h-96" />
       <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">
-        A football stadium is the visible destination, but squad balance is built in recruitment and training.
-        Photograph by Sammie Chaffin via Unsplash.
+        Youri Tielemans celebrates against Nottingham Forest in the 2026/27 Premier League season. Official Manchester United match image.
       </figcaption>
     </figure>
 
@@ -278,8 +277,8 @@ const SquadBuildingArticle = ({ article }: { article: Article }) => (
       </div>
 
       <figure className="overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
-        <img src={`${import.meta.env.BASE_URL}images/football-tactics-training.jpg`} alt="Footballer training with a ball on a pitch" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
-        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">Player profiles should translate into repeatable responsibilities on the pitch. Photograph via Unsplash.</figcaption>
+        <img src={`${import.meta.env.BASE_URL}images/man-utd-bruno-arsenal-2026.webp`} alt="Bruno Fernandes scores a penalty for Manchester United at Arsenal" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
+        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">Bruno Fernandes from the penalty spot at Arsenal in the 2026/27 Premier League season. Official Manchester United match image.</figcaption>
       </figure>
 
       <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">4. Make versatility part of recruitment</h2>
@@ -314,6 +313,25 @@ const SquadBuildingArticle = ({ article }: { article: Article }) => (
         </table>
       </div>
       <p>I would assess these decisions carefully. Amad’s creativity would make a sale significant. Martínez’s passing ability would need to be replaced as part of the defensive plan. Neither departure should happen without a clear replacement or development plan.</p>
+      <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Performance evidence for the calls to move on</h3>
+      <p>These figures are a historical evidence snapshot, not a claim about current 2026/27 form. They help explain where profile or availability questions arise.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-base">
+          <thead><tr className="border-b border-primary-200 text-left dark:border-primary-400/20"><th className="py-3 pr-4">Player</th><th className="py-3 pr-4">Published record</th><th className="py-3">Recruitment interpretation</th></tr></thead>
+          <tbody>
+            {[
+              ['Lisandro Martínez', 'Just 14 appearances in 2023/24; another long-term injury in February 2025.', 'His passing is valuable, but recurring availability limits reliable left-sided cover.'],
+              ['Manuel Ugarte', '45 appearances in his debut season, plus 2 goals across that campaign.', 'Strong availability and defensive work, but not enough evidence of the progressive passing profile I prefer.'],
+              ['Joshua Zirkzee', 'Seven United goals in 2024/25: his debut goal and six further goals.', 'He can contribute creatively, yet the club needs a more direct penalty-box goalscoring profile.'],
+              ['Amad', '11 goals across 2024/25; a more reserved 2025/26 followed due to African Cup of Nations scheduling.', 'He has proved he can create and finish, so his sale should depend on Lacey and a direct winger being ready.'],
+              ['Mason Mount', '27 appearances in 2024/25, including 3 goals across United matches.', 'His ability remains valuable, but his role overlaps with multiple attacking profiles.'],
+            ].map(([player, record, interpretation]) => (
+              <tr key={player} className="border-b border-primary-100 dark:border-primary-400/10"><td className="py-3 pr-4 font-semibold">{player}</td><td className="py-3 pr-4">{record}</td><td className="py-3">{interpretation}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-base">The strongest evidence-led use of these numbers is to define recruitment requirements, not to judge a player solely from a season total. Availability, minutes, age, tactical role, chance quality and injury history should be compared before a decision.</p>
 
       <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">6. My proposed 22-man Manchester United squad</h2>
       <h3 className="text-xl font-bold text-secondary-950 dark:text-white">Goalkeepers — 2</h3>
@@ -334,8 +352,8 @@ const SquadBuildingArticle = ({ article }: { article: Article }) => (
       <p>The new striker should offer a different penalty-box threat from Šeško. The new winger should stretch opposition defences, attack space and provide width when central forwards move inward.</p>
 
       <figure className="overflow-hidden rounded-2xl border border-primary-100 bg-white shadow-soft dark:border-primary-400/20 dark:bg-dark-800">
-        <img src={`${import.meta.env.BASE_URL}images/football-squad-pitch.jpg`} alt="Football match action on a pitch" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
-        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">The ideal squad gives the manager different solutions across a long season. Photograph via Unsplash.</figcaption>
+        <img src={`${import.meta.env.BASE_URL}images/man-utd-leipzig-action-2026.webp`} alt="Luke Shaw makes a defensive challenge in a Manchester United match" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
+        <figcaption className="px-5 py-3 text-sm text-secondary-500 dark:text-secondary-400">Luke Shaw challenges for the ball in Manchester United's 2026/27 match against RB Leipzig. Official Manchester United match image.</figcaption>
       </figure>
 
       <h2 className="pt-4 text-2xl font-bold text-secondary-950 dark:text-white">7. Why I would promote Shea Lacey</h2>
@@ -428,10 +446,15 @@ const SquadBuildingArticle = ({ article }: { article: Article }) => (
         <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team" target="_blank" rel="noreferrer">Manchester United Men’s First Team</a></li>
         <li><a className="text-link" href="https://www.manutd.com/en/news/premier-league-squad-confirmed-for-2026-27" target="_blank" rel="noreferrer">Manchester United 2026/27 Squad List</a></li>
         <li><a className="text-link" href="https://www.premierleague.com/en/clubs/1/manchester-united/squad" target="_blank" rel="noreferrer">Premier League Manchester United Squad</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/lisandro-martinez" target="_blank" rel="noreferrer">Lisandro Martínez — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/manuel-ugarte" target="_blank" rel="noreferrer">Manuel Ugarte — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/joshua-zirkzee" target="_blank" rel="noreferrer">Joshua Zirkzee — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/amad-diallo" target="_blank" rel="noreferrer">Amad — Manchester United profile</a></li>
+        <li><a className="text-link" href="https://www.manutd.com/en/teams/mens-team/mason-mount" target="_blank" rel="noreferrer">Mason Mount — Manchester United profile</a></li>
         <li><a className="text-link" href="https://theanalyst.com/articles/man-utd-january-transfer-priorities-stats" target="_blank" rel="noreferrer">Opta Analyst — Manchester United Transfer Priorities</a></li>
         <li><a className="text-link" href="https://www.skysports.com/football/news/13626605/premier-league-transfers-what-your-club-plans-to-do-in-january-window-2027" target="_blank" rel="noreferrer">Sky Sports — January 2027 Transfer Plans</a></li>
       </ul>
-      <p className="rounded-xl border border-primary-100 bg-primary-50/70 p-5 text-base dark:border-primary-400/20 dark:bg-primary-400/10"><strong>Editorial note:</strong> This article presents a personal recruitment philosophy. Proposed departures and incoming players are hypothetical. Performance-based judgments would be stronger with verified player statistics and availability records before publication.</p>
+      <p className="rounded-xl border border-primary-100 bg-primary-50/70 p-5 text-base dark:border-primary-400/20 dark:bg-primary-400/10"><strong>Editorial note:</strong> This article presents a personal recruitment philosophy. Proposed departures and incoming players are hypothetical.</p>
     </div>
     <a href="#/blog" className="text-link mt-10 inline-block">← Back to the blog</a>
   </article>
